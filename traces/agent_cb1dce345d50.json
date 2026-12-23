@@ -1,0 +1,24 @@
+{
+  "execution_id": "cb1dce345d50",
+  "timestamp": "2026-12-23T06:53:33.178651+00:00",
+  "input_message": "I had to pay a fee when buying items with my card.",
+  "steps": [
+    {
+      "step": 1,
+      "action": "lookup_policy",
+      "query": "billing",
+      "observation": "{\"billing\": \"Money already charged or owed back: fees, surcharges, duplicate or unexplained charges, refunds requested or missing.\", \"bug\": \"Something that should work is failing: declined or rejected payments, withdrawals, transfers or top-ups; a card or contactless not working.\", \"how-to\": \"A request to do or set up something: activate or order a card, get a virtual card, change a PIN, edit details, verify identity, close the account.\", \"tie-breakers\": \"A refund request is billing even when phrased as 'how do I'. A failed attempt to do something is bug, not how-to. A question about the price of a fee is billing.\"}"
+    },
+    {
+      "step": 2,
+      "action": "final",
+      "label": "billing"
+    }
+  ],
+  "status": "success",
+  "predicted_label": "billing",
+  "tool_used": true,
+  "input_tokens": 464,
+  "output_tokens": 54,
+  "duration_ms": 7146.9
+}

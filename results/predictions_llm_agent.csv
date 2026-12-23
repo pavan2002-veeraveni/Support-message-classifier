@@ -1,0 +1,181 @@
+text,label,intent,predicted
+No refund showing in my statement.,billing,Refund_not_showing_up,billing
+Why did the app deny my top-up?,bug,top_up_failed,billing
+Can you tell me whats going on with my card it seems to be not working?,bug,card_not_working,billing
+How do I order a card?,how-to,order_physical_card,how-to
+What is this €1 fee in my statement?,billing,extra_charge_on_statement,billing
+I made a transfer and the person I transferred the money to didn't receive the right amount? Why did this happen and how do I get the rest of the money to them?,billing,transfer_fee_charged,billing
+I am sure I have plenty of money to transfer but my transfer is being declined.,bug,declined_transfer,billing
+Can I use my social security card as a form of identity?,how-to,verify_my_identity,how-to
+I need a refund on an item I have not received. Am I able to simply cancel the payment? I don't know how to do this.,billing,request_refund,billing
+The store card reader would not accept my card.,bug,declined_card_payment,bug
+I noticed an extra pound charge?,billing,extra_charge_on_statement,billing
+I didn't know I was going to get charged to use my card.,billing,card_payment_fee_charged,billing
+I was not able to use the ATM to get cash,bug,declined_cash_withdrawal,bug
+"I made a big purchase that I regretted and cancelled, the merchant said that my refund was submitted. Can you confirm to me that all of my money was truly returned to me?",billing,Refund_not_showing_up,billing
+I requested a refund from a merchant but don't see the money in my account. Are you able to check with the merchant or process the refund manually?,billing,Refund_not_showing_up,billing
+I had to pay a fee when buying items with my card.,billing,card_payment_fee_charged,billing
+How do I use the disposable cards?,how-to,get_disposable_virtual_card,__error__
+I tried to make a transfer and it didn't work.,bug,failed_transfer,__error__
+Why did withdrawing money cost me extra?,billing,cash_withdrawal_charge,__error__
+Help me delete my account. I am not satisfied with the service.,how-to,terminate_account,__error__
+I got a strange fee when I used the ATM.,billing,cash_withdrawal_charge,__error__
+How can I create a disposable virtual card?,how-to,get_disposable_virtual_card,__error__
+My card does not work,bug,card_not_working,__error__
+I tried to use my disposable virtual card to pay a subscription to the gym and it got rejected. Any ideas why?,bug,virtual_card_not_working,__error__
+Why has my card been declined?,bug,declined_card_payment,billing
+how do i get a new card,how-to,order_physical_card,how-to
+"I have enough money in my account, so why is my card being declined?",bug,declined_card_payment,billing
+I believe my top up has failed,bug,top_up_failed,billing
+What is the process for activating a new card.,how-to,activate_my_card,how-to
+Why is my card not working anymore?,bug,card_not_working,billing
+My attempted transfer failed.,bug,failed_transfer,bug
+I need you to delete my account now.,how-to,terminate_account,how-to
+What will I be charged for a physical card?,how-to,order_physical_card,billing
+Why am I unable to withdrawal cash?,bug,declined_cash_withdrawal,billing
+"I got a transfer fail message, but no explanation of why-- what happened?",bug,failed_transfer,billing
+"I did not receive my purchase, how do I cancel it?",billing,request_refund,billing
+I was trying to purchase something at the store today and my card has been declined. Why has this happened?,bug,declined_card_payment,billing
+Can you please help me in canceling my order.,billing,request_refund,billing
+Help me with my contactless which isn't working.,bug,contactless_not_working,bug
+Why would you decline my card?,bug,declined_card_payment,billing
+I've just got married and want to change my name.,how-to,edit_personal_details,__error__
+will you be able to activate my card,how-to,activate_my_card,how-to
+Is it possible to order a card?,how-to,order_physical_card,how-to
+WHAT CAN I DO AFTER THE CARD MISSING,how-to,activate_my_card,__error__
+I've been waiting for a refund to show up and I don't see it on my statement yet.,billing,Refund_not_showing_up,__error__
+"I recently got a new place while I'm staying abroad and have been using this account to manage payments, but suddenly I am seeing fees increase. Where are these additional fees coming from?",billing,transfer_fee_charged,__error__
+I bought something and now I want a refund.,billing,request_refund,__error__
+How do I troubleshoot my contactless?,bug,contactless_not_working,__error__
+I got a message that my transfer was declined.,bug,declined_transfer,__error__
+"When using my card I was charged a fee for doing so, why?",billing,card_payment_fee_charged,__error__
+My card is broken,bug,card_not_working,__error__
+How can I get a refund for a purchase?,billing,request_refund,billing
+My card needs to be activated asap,how-to,activate_my_card,billing
+"I'm having issues with my card. You guys keep declining it for some reason. I haven't had any issues up until this point. What is going on? I've tried a handful of times with the same, unfortunate, result!",bug,declined_transfer,billing
+How do I go about getting a refund?,billing,request_refund,billing
+Why was money taken for a transfer?,billing,transfer_fee_charged,billing
+How do I activate a card I received?,how-to,activate_my_card,how-to
+I got a new address and need to change my information.,how-to,edit_personal_details,how-to
+"Hi, Last week I have contacted the seller for a refund as directed by you, but i have not received the money yet. Please look into this issue with seller and help me in getting the refund.",billing,Refund_not_showing_up,billing
+Does it cost anyting to get my own card?,how-to,order_physical_card,billing
+"I'm pretty frustrated about a pound charge that keeps showing up in my account statement. It's listed in the app as ""pending"", it never changes, and now I'm thinking someone's hacked my account!",billing,extra_charge_on_statement,billing
+This fee shouldn't be there after I paid with a card.,billing,card_payment_fee_charged,billing
+make my account go away,how-to,terminate_account,how-to
+I need a single use card for shopping online,how-to,get_disposable_virtual_card,how-to
+Why is my physical card not working?,bug,card_not_working,bug
+Please explain why my card was declined?,bug,declined_card_payment,billing
+"Why does the ATM continually decline my card? I've tried multiple times on different machines with the same results. I thought I had enough funds for this, so please help me understand why this is happening.",bug,declined_cash_withdrawal,billing
+I didn't know there was a charge for tranferring. What is the charge?,billing,transfer_fee_charged,billing
+What should I do if my card doesn't work?,bug,card_not_working,__error__
+Why won't cash come out of the ATM?,bug,declined_cash_withdrawal,__error__
+Why is there a fee for withdrawing?,billing,cash_withdrawal_charge,__error__
+Where do you deliver cards to?,how-to,order_physical_card,__error__
+I want a refund for my item,billing,request_refund,__error__
+How do I change my address?,how-to,edit_personal_details,__error__
+I want to close my account due to poor customer service.,how-to,terminate_account,billing
+How do you fix my card payment?,bug,declined_card_payment,billing
+Why am I being declined?,bug,declined_card_payment,billing
+"I was told to verify my identity, how do I do that?",how-to,verify_my_identity,how-to
+I want to choose a new PIN.,how-to,change_pin,how-to
+My transfer failed,bug,failed_transfer,bug
+"I would like to delete my account now, please.",how-to,terminate_account,how-to
+Why did my my transfer get declined?,bug,declined_transfer,billing
+The ATM keeps declining my card! I tried two different ATMs already can you please check if everything is alright with my account??,bug,declined_cash_withdrawal,billing
+Why is there a charge for my transfer?,billing,transfer_fee_charged,billing
+I'd like my account to be deleted. I'm not satisfied with the service you provide.,how-to,terminate_account,billing
+Why was my account assessed a fee for an ATM transaction?,billing,cash_withdrawal_charge,billing
+Why are the payments being declined on my new card? I tried several times to use my new card to pay for my gas at the Shell station in my neighborhood. I am very distressed about my new card not working.,bug,declined_card_payment,billing
+"I received a ""declined"" message when doing a transfer",bug,declined_transfer,billing
+What does the decline message mean,bug,declined_transfer,billing
+Why did I have to pay a fee when I got cash?,billing,cash_withdrawal_charge,billing
+I see an extra 1£ charge on my app. Why did It charge me extra?,billing,extra_charge_on_statement,__error__
+Why hasn't my refund been appiled to my account?,billing,Refund_not_showing_up,billing
+Explain how to verify my identity?,how-to,verify_my_identity,__error__
+How do the disposable cards work?,how-to,get_disposable_virtual_card,__error__
+I tried using my ATM card at your Notting Hill location today. It did not work. Am I doing something wrong?,bug,declined_cash_withdrawal,__error__
+"May monthly payment to Apple has been declined but I don't know why, they are going to re-try the payment and it must go through, can you tell me what is going on please?",bug,declined_card_payment,__error__
+I added money but my top-up wasn't processed by the app.,bug,top_up_failed,__error__
+My last name has changed and I need to update my account details.,how-to,edit_personal_details,how-to
+I need some help with identity verification.,how-to,verify_my_identity,how-to
+I think youre system may be broken because I have tried transfer money 5x and it isnt working! I'm not doing anything complicated it is what I usually do.,bug,failed_transfer,bug
+I've changed my mind on an item. How do I get a refund?,billing,request_refund,billing
+This is very frustrating. I can't get my card to work on any ATM I try and I've tried 3 of them so far. What's going on? Can you please fix this issue immediately?,bug,declined_cash_withdrawal,billing
+How do I update my address?,how-to,edit_personal_details,how-to
+"If I'm getting my identity verified, what all do I need?",how-to,verify_my_identity,how-to
+What are disposable cards?,how-to,get_disposable_virtual_card,how-to
+I thought you guys offered free transfers. Why was I charged?,billing,transfer_fee_charged,billing
+I would like to be assisted with the activation of my card.,how-to,activate_my_card,how-to
+Why are my transfers getting declined?,bug,declined_transfer,billing
+Why was I charged an extra fee when doing a transfer?,billing,transfer_fee_charged,billing
+I am having trouble withdrawing cash.,bug,declined_cash_withdrawal,how-to
+How do you check my identity?,how-to,verify_my_identity,how-to
+I need to update my phone number.,how-to,edit_personal_details,how-to
+What do I have to do to activate my card?,how-to,activate_my_card,how-to
+I moved to a new city and need to change my address,how-to,edit_personal_details,how-to
+My statement is showing I was Charged a dollar and I am not sure why.,billing,extra_charge_on_statement,__error__
+I thought transfers were free. Why was I charged to transfer?,billing,transfer_fee_charged,__error__
+Why does my card continually get declined? I thought I had enough money in there but I've tried several times now and it still isn't working.,bug,declined_transfer,__error__
+Please delete the duplicate payment that was made to my account. One payment is still pending and I do not want to pay twice.,billing,transaction_charged_twice,__error__
+The app has rejected my top up.,bug,top_up_failed,__error__
+Can you please explain why I was charged an extra fee for my transfer?,billing,transfer_fee_charged,__error__
+I can't see my refund in my history.,billing,Refund_not_showing_up,__error__
+I tried to buy something online yesterday but it kept saying declined. Tried again today but same thing happened. What's wrong?,bug,declined_transfer,billing
+How do I get my virtual card?,how-to,getting_virtual_card,how-to
+My transfer got declined.,bug,declined_transfer,billing
+I cannot make transactions with my virtual card.,bug,virtual_card_not_working,bug
+Is the bank the only place I can change my PIN>,how-to,change_pin,how-to
+Where did the extra fee on my statement come from?,billing,extra_charge_on_statement,billing
+Can you cancel my purchase?,billing,request_refund,billing
+Is it normal to be charged an extra fee when paying with my card?,billing,card_payment_fee_charged,billing
+Please explain the extra fee when I paid with the card.,billing,card_payment_fee_charged,billing
+i entered my pin in wrong and got it frozen. how many tries do i have,bug,declined_cash_withdrawal,how-to
+I am very dissatisfied with the services that you are providing. I want to cancel my account.,how-to,terminate_account,billing
+I'm not sure how disposable virtual cards work. Please help.,how-to,get_disposable_virtual_card,how-to
+What steps do I take to verify my identity?,how-to,verify_my_identity,how-to
+Why was a fee changed for my transfer?,billing,transfer_fee_charged,billing
+Can I get some help to get me card activated?,how-to,activate_my_card,how-to
+Can you tell me why I was charged to withdraw cash?,billing,cash_withdrawal_charge,billing
+Can you explain the disposable cards to me?,how-to,get_disposable_virtual_card,how-to
+"Your system is broken. My transfers keep failing, 5 times now.",bug,failed_transfer,__error__
+I'm not okay with this fee on my statement.,billing,extra_charge_on_statement,__error__
+Duplicate transactions appear on my account,billing,transaction_charged_twice,__error__
+Why was the transfer declined?,bug,declined_transfer,__error__
+why must I prove ID,how-to,verify_my_identity,__error__
+"I transferred my funds, why did it not go through?",bug,failed_transfer,__error__
+I need to be made aware when I am being charged an extra amount for payments please. I looked over the app earlier and noticed an additional feel related to one of the payments. I was not warned about this before.,billing,card_payment_fee_charged,__error__
+How about disposable virtual cards?,how-to,get_disposable_virtual_card,billing
+My card didn't go through. It doesn't make sense. You told me that everything was ok.,bug,declined_card_payment,billing
+"Not living in same place, need to change details",how-to,edit_personal_details,billing
+Is there always a charge when withdrawing money?,billing,cash_withdrawal_charge,billing
+My withdrawal was cancelled.,bug,declined_cash_withdrawal,billing
+I am not able to do contactless.,bug,contactless_not_working,how-to
+Can I edit my details?,how-to,edit_personal_details,how-to
+Tell me why my topup wouldn't go through?,bug,top_up_failed,billing
+Why was there a fee for my transfer?,billing,transfer_fee_charged,billing
+Why did I get charged more than once?,billing,transaction_charged_twice,billing
+This company sucks! Can you delete my account?,how-to,terminate_account,how-to
+My cash withdrawl was declined why?,bug,declined_cash_withdrawal,billing
+"Why is there now a charge for making cash withdrawals? I wanted some cash after I went to the grocery store, and there's a new fee!",billing,cash_withdrawal_charge,billing
+What is the process to create a disposable virtual card?,how-to,get_disposable_virtual_card,how-to
+I make payments for my place abroad using this account and since i use it so frequently I was wondering why did the fees increase suddenly rather than decreasing? I would think customers like me should receive incentives for using your service,billing,transfer_fee_charged,billing
+What is this charge on my account for a cash withdrawl?,billing,cash_withdrawal_charge,billing
+Is there an alternative to a physical card?,how-to,getting_virtual_card,how-to
+"I could not get a top-up to work, why?",bug,top_up_failed,billing
+Why am I not able to withdraw cash from this ATM?,bug,declined_cash_withdrawal,__error__
+I must change my address.,how-to,edit_personal_details,__error__
+Can you tell me if a credit/refund is coming from a seller? I asked for refund directly from them and am still waiting. It's been a week now and i still havn't seen my refund yet.,billing,Refund_not_showing_up,__error__
+How do I change the details in my account?,how-to,edit_personal_details,__error__
+Delete this account!,how-to,terminate_account,__error__
+"It's been over a month and i still haven't received my goods! I ordered a pencil for crying out loud, it's not that hard to deliver that! I'm done with these people, give me a refund immediately! I'll search for my Japanese exclusive pencil elsewhere!",billing,request_refund,__error__
+Where will I get my card?,how-to,order_physical_card,__error__
+How can I change my name because I just got married?,how-to,edit_personal_details,__error__
+Why did you charge me for a cash withdrawal?,billing,cash_withdrawal_charge,__error__
+Why does my statement show an extra fee?,billing,extra_charge_on_statement,billing
+Why have I been charged a fee for cash withdrawal?,billing,cash_withdrawal_charge,billing
+I tried to do a transfer but I got a message that it was declined.,bug,declined_transfer,billing
+"I just saw a charge for a cash withdrawal that I made! ATM withdrawals have always been free in the past, so why is there suddenly a charge? What is it going to cost me now?",billing,cash_withdrawal_charge,billing
+Why won't my card work.,bug,card_not_working,billing
+tell me how I can order my card.,how-to,order_physical_card,how-to
+why do I need to show ID,how-to,verify_my_identity,how-to
+Where can cards be delivered?,how-to,order_physical_card,billing

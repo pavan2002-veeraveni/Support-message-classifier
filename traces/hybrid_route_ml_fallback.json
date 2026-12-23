@@ -1,0 +1,8 @@
+{
+  "input_message": "WHAT CAN I DO AFTER THE CARD MISSING",
+  "threshold": 0.61,
+  "llm_available": false,
+  "label": "how-to",
+  "ml_confidence": 0.57,
+  "stage": "ml_fallback"
+}

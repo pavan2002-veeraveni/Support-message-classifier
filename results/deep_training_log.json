@@ -1,0 +1,65 @@
+{
+  "epochs": 20,
+  "validation_accuracy_by_epochs": {
+    "5": 0.9305555555555556,
+    "10": 0.9375,
+    "20": 0.9444444444444444,
+    "30": 0.9375,
+    "40": 0.9444444444444444
+  },
+  "epoch_curve": [
+    {
+      "epochs": 5,
+      "val_accuracy": 0.9306,
+      "train_seconds": 3.615
+    },
+    {
+      "epochs": 10,
+      "val_accuracy": 0.9375,
+      "train_seconds": 0.303,
+      "gain_points_per_extra_minute": null
+    },
+    {
+      "epochs": 20,
+      "val_accuracy": 0.9444,
+      "train_seconds": 0.552,
+      "gain_points_per_extra_minute": 166.3
+    },
+    {
+      "epochs": 30,
+      "val_accuracy": 0.9375,
+      "train_seconds": 0.812,
+      "gain_points_per_extra_minute": -159.2
+    },
+    {
+      "epochs": 40,
+      "val_accuracy": 0.9444,
+      "train_seconds": 1.287,
+      "gain_points_per_extra_minute": 87.2
+    }
+  ],
+  "epoch_search_seconds": 6.702,
+  "final_training_seconds": 0.817,
+  "loss_per_epoch": [
+    0.9296,
+    0.568,
+    0.3312,
+    0.2025,
+    0.1392,
+    0.0969,
+    0.0878,
+    0.0585,
+    0.0492,
+    0.0466,
+    0.0573,
+    0.0409,
+    0.045,
+    0.0372,
+    0.0197,
+    0.0263,
+    0.029,
+    0.0223,
+    0.0307,
+    0.0285
+  ]
+}

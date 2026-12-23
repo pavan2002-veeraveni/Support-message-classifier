@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --page: #f9f9f7; --surface: #fcfcfb; --ink: #0b0b0b; --muted: #5f5e58;
+  --line: #e1e0d9; --series: #2a78d6; --heat: 42, 120, 214; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0d0d0d; --surface: #1a1a19; --ink: #f4f4f2; --muted: #b4b3aa;
+    --line: #2c2c2a; --series: #3987e5; --heat: 57, 135, 229; color-scheme: dark;
+  }
+}
+@theme inline {
+  --color-page: var(--page); --color-surface: var(--surface); --color-ink: var(--ink);
+  --color-muted: var(--muted); --color-line: var(--line); --color-series: var(--series);
+}
+body { background: var(--page); color: var(--ink); font-family: system-ui, sans-serif; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 0.8rem; }
+input, select, textarea { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 0.5rem 0.7rem; }
+:focus-visible { outline: 2px solid var(--series); outline-offset: 2px; }

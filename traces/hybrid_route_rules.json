@@ -1,0 +1,8 @@
+{
+  "input_message": "No refund showing in my statement.",
+  "threshold": 0.61,
+  "llm_available": true,
+  "label": "billing",
+  "stage": "rules",
+  "rule": "refund"
+}

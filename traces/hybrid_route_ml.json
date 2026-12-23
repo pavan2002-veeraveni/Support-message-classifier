@@ -1,0 +1,8 @@
+{
+  "input_message": "Why did the app deny my top-up?",
+  "threshold": 0.61,
+  "llm_available": true,
+  "label": "bug",
+  "ml_confidence": 0.9885,
+  "stage": "ml"
+}

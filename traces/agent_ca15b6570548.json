@@ -1,0 +1,28 @@
+{
+  "execution_id": "ca15b6570548",
+  "timestamp": "2026-12-23T06:56:46.590693+00:00",
+  "input_message": "What will I be charged for a physical card?",
+  "steps": [
+    {
+      "event": "api_error",
+      "type": "RateLimitError",
+      "attempt": 1
+    },
+    {
+      "event": "api_error",
+      "type": "RateLimitError",
+      "attempt": 2
+    },
+    {
+      "event": "api_error",
+      "type": "RateLimitError",
+      "attempt": 3
+    }
+  ],
+  "status": "failed",
+  "predicted_label": null,
+  "tool_used": false,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "duration_ms": 18199.76
+}

@@ -1,0 +1,6 @@
+{
+  "billing": "Money already charged or owed back: fees, surcharges, duplicate or unexplained charges, refunds requested or missing.",
+  "bug": "Something that should work is failing: declined or rejected payments, withdrawals, transfers or top-ups; a card or contactless not working.",
+  "how-to": "A request to do or set up something: activate or order a card, get a virtual card, change a PIN, edit details, verify identity, close the account.",
+  "tie-breakers": "A refund request is billing even when phrased as 'how do I'. A failed attempt to do something is bug, not how-to. A question about the price of a fee is billing."
+}

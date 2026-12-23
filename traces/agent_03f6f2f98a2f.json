@@ -1,0 +1,24 @@
+{
+  "execution_id": "03f6f2f98a2f",
+  "timestamp": "2026-12-23T06:52:12.529775+00:00",
+  "input_message": "Can I use my social security card as a form of identity?",
+  "steps": [
+    {
+      "step": 1,
+      "action": "lookup_policy",
+      "query": "how-to",
+      "observation": "{\"billing\": \"Money already charged or owed back: fees, surcharges, duplicate or unexplained charges, refunds requested or missing.\", \"bug\": \"Something that should work is failing: declined or rejected payments, withdrawals, transfers or top-ups; a card or contactless not working.\", \"how-to\": \"A request to do or set up something: activate or order a card, get a virtual card, change a PIN, edit details, verify identity, close the account.\", \"tie-breakers\": \"A refund request is billing even when phrased as 'how do I'. A failed attempt to do something is bug, not how-to. A question about the price of a fee is billing.\"}"
+    },
+    {
+      "step": 2,
+      "action": "final",
+      "label": "how-to"
+    }
+  ],
+  "status": "success",
+  "predicted_label": "how-to",
+  "tool_used": true,
+  "input_tokens": 466,
+  "output_tokens": 62,
+  "duration_ms": 6944.71
+}

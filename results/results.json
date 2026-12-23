@@ -1,0 +1,184 @@
+{
+  "python": "3.13.15",
+  "machine": "AMD64",
+  "results": [
+    {
+      "model": "rules",
+      "accuracy": 0.9167,
+      "macro_f1": 0.9177,
+      "ms_per_item": 0.0533,
+      "p95_ms": 0.1482,
+      "usd_per_1k": 0.0,
+      "errors": 0,
+      "n_test": 180,
+      "confusion_matrix": [
+        [
+          55,
+          0,
+          5
+        ],
+        [
+          1,
+          51,
+          8
+        ],
+        [
+          1,
+          0,
+          59
+        ]
+      ]
+    },
+    {
+      "model": "tfidf_svm",
+      "accuracy": 0.9611,
+      "macro_f1": 0.9613,
+      "ms_per_item": 0.6266,
+      "p95_ms": 1.0302,
+      "usd_per_1k": 0.0,
+      "errors": 0,
+      "n_test": 180,
+      "confusion_matrix": [
+        [
+          57,
+          2,
+          1
+        ],
+        [
+          0,
+          58,
+          2
+        ],
+        [
+          0,
+          2,
+          58
+        ]
+      ]
+    },
+    {
+      "model": "embeddingbag",
+      "accuracy": 0.9556,
+      "macro_f1": 0.9555,
+      "ms_per_item": 0.1842,
+      "p95_ms": 0.281,
+      "usd_per_1k": 0.0,
+      "errors": 0,
+      "n_test": 180,
+      "confusion_matrix": [
+        [
+          56,
+          3,
+          1
+        ],
+        [
+          1,
+          59,
+          0
+        ],
+        [
+          2,
+          1,
+          57
+        ]
+      ]
+    },
+    {
+      "model": "llm_agent",
+      "accuracy": 0.4667,
+      "macro_f1": 0.51,
+      "ms_per_item": 2428.1925,
+      "p95_ms": 4131.6678,
+      "usd_per_1k": 0.070635,
+      "errors": 52,
+      "n_test": 180,
+      "confusion_matrix": [
+        [
+          40,
+          0,
+          0,
+          20
+        ],
+        [
+          32,
+          8,
+          3,
+          17
+        ],
+        [
+          9,
+          0,
+          36,
+          15
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "model": "hybrid",
+      "accuracy": 0.9833,
+      "macro_f1": 0.9833,
+      "ms_per_item": 50.0936,
+      "p95_ms": 12.2791,
+      "usd_per_1k": 0.002764,
+      "errors": 0,
+      "n_test": 180,
+      "confusion_matrix": [
+        [
+          58,
+          1,
+          1
+        ],
+        [
+          0,
+          59,
+          1
+        ],
+        [
+          0,
+          0,
+          60
+        ]
+      ]
+    }
+  ],
+  "hybrid": {
+    "threshold": 0.61,
+    "route_percent": {
+      "rules": 60.0,
+      "ml": 37.2,
+      "agent": 2.8,
+      "ml_fallback": 0.0
+    },
+    "trusted_rules": [
+      "account-admin",
+      "cannot-do",
+      "card-setup",
+      "duplicate",
+      "negation-failure",
+      "refund",
+      "something-broken"
+    ],
+    "rule_train_precision": {
+      "account-admin": 1.0,
+      "cannot-do": 1.0,
+      "card-setup": 0.9718,
+      "charges": 0.9699,
+      "duplicate": 1.0,
+      "how-question": 0.4706,
+      "negation-failure": 1.0,
+      "problem-words": 0.9444,
+      "refund": 1.0,
+      "something-broken": 1.0
+    }
+  },
+  "rule_count": 10,
+  "rule_tuning_passes": 2,
+  "rule_tuning_minutes": null,
+  "svm_train_seconds": 0.027
+}

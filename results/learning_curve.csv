@@ -1,0 +1,5 @@
+labels,accuracy_mean,accuracy_std,train_seconds,gain_points_per_100_labels,gain_points_per_extra_minute
+100,0.84,0.0215,0.131,,
+200,0.8933,0.0166,0.249,5.33,2710.2
+400,0.9233,0.0174,0.481,1.5,775.9
+720,0.9567,0.0022,0.845,1.04,550.5
