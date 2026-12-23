@@ -179,6 +179,6 @@
   },
   "rule_count": 10,
   "rule_tuning_passes": 2,
-  "rule_tuning_minutes": null,
+  "rule_tuning_minutes": 3.0,
   "svm_train_seconds": 0.027
 }

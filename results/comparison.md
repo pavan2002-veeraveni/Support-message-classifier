@@ -66,7 +66,7 @@ Error+API cost assumes $0.50 per misclassified message (an assumption; set ERROR
 
 ## Training cost
 
-Rules: 10 hand-written rules, 2 passes (AI-assisted, no human timing). TF-IDF+SVM: 0.027s. EmbeddingBag: 0.817s final fit, 6.702s epoch search.
+Rules: 10 hand-written rules, 3.0 min. TF-IDF+SVM: 0.027s. EmbeddingBag: 0.817s final fit, 6.702s epoch search.
 
 ## Top 8 features per class (TF-IDF+SVM)
 

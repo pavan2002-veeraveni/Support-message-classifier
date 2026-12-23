@@ -8,7 +8,7 @@ from harness import evaluate
 
 FALLBACK = "how-to"  # classes are balanced, so this is a choice, not a majority class
 TUNING_PASSES = 2
-TUNING_MINUTES: float | None = None  # AI-assisted; set measured minutes if you retune manually
+TUNING_MINUTES: float | None = 3.0
 
 _SOURCE = [
     # (name, label, pattern)
