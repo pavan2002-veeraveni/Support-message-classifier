@@ -6,3 +6,8 @@ venv/
 .env
 artifacts/
 node_modules/
+.vercel/
+
+.vercel
+.env*
+.vercel/
